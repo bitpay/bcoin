@@ -24,17 +24,17 @@
     "node": ">=7.6.0"
   },
   "dependencies": {
-    "bn.js": "4.11.8",
-    "elliptic": "6.4.0",
-    "mongoose": "^4.11.9",
+    "bn.js": "4.12.3",
+    "elliptic": "6.6.1",
+    "mongoose": "^9.9.4",
     "n64": "0.0.18",
     "bcoin-mongo-models": "https://github.com/bitpay/bcoin-mongo-models"
   },
   "optionalDependencies": {
     "bcoin-native": "0.0.23",
     "leveldown": "1.7.2",
-    "secp256k1": "3.3.0",
-    "socket.io": "2.0.3",
+    "secp256k1": "3.8.1",
+    "socket.io": "2.5.0",
     "socket.io-client": "2.0.3"
   },
   "devDependencies": {
